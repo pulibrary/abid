@@ -237,7 +237,7 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    net-ssh (8.1.2)
+    net-ssh (8.2.0)
       logger
       openssl (>= 3.2.0)
     nio4r (2.7.5)
@@ -537,7 +537,7 @@ DEPENDENCIES
   net-imap
   net-pop
   net-smtp
-  net-ssh (= 8.1.2)
+  net-ssh (= 8.2.0)
   omniauth-rails_csrf_protection
   omniauth_openid_connect
   pg
