@@ -84,10 +84,10 @@
         "/^.circleci/config.yml$/"
       ],
       "matchStrings": [
-        "yarn-version:.*'(?<currentValue>.*?)'"
+        "pnpm-version:.*'(?<currentValue>.*?)'"
       ],
       "datasourceTemplate": "npm",
-      "depNameTemplate": "yarn"
+      "depNameTemplate": "pnpm"
     },
     {
       "customType": "regex",

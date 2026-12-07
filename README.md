@@ -36,7 +36,7 @@ can also provide the data from which book spine labels can be printed.
 
 ```sh
 bundle install
-yarn install
+pnpm install
 ```
 (Remember you'll need to run the above commands on an ongoing basis as dependencies are updated.)
 
