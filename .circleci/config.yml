@@ -64,25 +64,23 @@ jobs:
       - checkout
       - setup-bundler
 
-      # Only necessary if app uses webpacker or yarn in some other way
       - restore_cache:
           keys:
-            - abid-yarn-v3-{{ checksum "yarn.lock" }}
+            - abid-pnpm-{{ checksum "pnpm-lock.yaml" }}
 
       - node/install:
           node-version: '26.14.0'
-          install-yarn: true
-          yarn-version: '1.22.22'
+          install-pnpm: true
+          pnpm-version: '12.26.0'
       - run: node --version
       - run:
-          name: Yarn Install
-          command: yarn install --cache-folder ~/.cache/yarn --ignore-scripts
+          name: pnpm Install
+          command: pnpm install --frozen-lockfile --ignore-scripts
 
-      # Store yarn / webpacker cache
       - save_cache:
-          key: abid-yarn-v3-{{ checksum "yarn.lock" }}
+          key: abid-pnpm-{{ checksum "pnpm-lock.yaml" }}
           paths:
-            - ~/.cache/yarn
+            - ~/.local/share/pnpm/store
 
       - persist_to_workspace:
           root: '~/abid'
@@ -104,12 +102,12 @@ jobs:
       - setup-bundler
       - node/install:
           node-version: '26.14.0'
-          install-yarn: true
-          yarn-version: '1.22.22'
+          install-pnpm: true
+          pnpm-version: '12.26.0'
       - run: node --version
       - run:
-          name: Yarn Install
-          command: yarn install --cache-folder ~/.cache/yarn --ignore-scripts
+          name: pnpm Install
+          command: pnpm install --frozen-lockfile --ignore-scripts
 
       # ensure we have psql which we need for db:schema:load
       - run: wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo apt-key add -

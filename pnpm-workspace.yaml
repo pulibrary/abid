@@ -1,0 +1,10 @@
+# pnpm settings: https://pnpm.io/settings
+
+# 4 day cool down (in minutes)
+minimumReleaseAge: 5760
+
+strictDepBuilds: true
+# Allow dependencies to run scripts
+allowBuilds:
+  "@parcel/watcher": false
+  core-js: false
