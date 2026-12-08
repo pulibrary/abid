@@ -40,7 +40,7 @@ FROM prebuild AS node
 # renovate: datasource=node-version depName=node
 ARG NODE_VERSION=26.14.0
 # renovate: datasource=npm depName=pnpm versioning=npm
-ARG PNPM_VERSION=12.26.0
+ARG PNPM_VERSION=12.27.0
 ENV PATH=/usr/local/node/bin:$PATH
 RUN curl -sL https://github.com/nodenv/node-build/archive/master.tar.gz | tar xz -C /tmp/ && \
     /tmp/node-build-master/bin/node-build "${NODE_VERSION}" /usr/local/node && \
