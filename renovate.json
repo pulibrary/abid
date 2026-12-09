@@ -13,12 +13,13 @@
     "dockerfile",
     "nodenv",
     "npm",
+    "github-actions",
     "custom.regex"
   ],
+  "timezone": "America/New_York",
   "lockFileMaintenance": {
     "enabled": true,
-    "automerge": false,
-    "minimumReleaseAge": null,
+    "automerge": true,
     "schedule": [
       "* 20-23 * * 1"
     ]
