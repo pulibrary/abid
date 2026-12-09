@@ -69,7 +69,7 @@ jobs:
             - abid-pnpm-{{ checksum "pnpm-lock.yaml" }}
 
       - node/install:
-          node-version: '26.14.0'
+          node-version: '26.15.0'
           install-pnpm: true
           pnpm-version: '12.27.0'
       - run: node --version
@@ -101,7 +101,7 @@ jobs:
           google-chrome --version
       - setup-bundler
       - node/install:
-          node-version: '26.14.0'
+          node-version: '26.15.0'
           install-pnpm: true
           pnpm-version: '12.27.0'
       - run: node --version
