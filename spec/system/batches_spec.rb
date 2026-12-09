@@ -58,6 +58,16 @@ RSpec.describe "Batch management" do
     expect(page).to have_content "Deleted Batch"
     expect(page).not_to have_content identifier.full_identifier
   end
+  it "renders batch tables with DataTables", js: true do
+    batch = FactoryBot.create(:batch, user: user)
+    visit batches_path
+
+    within("#unsynchronized-batches") do
+      expect(page).to have_css(".dt-container.dt-bootstrap5 table.datatable")
+      expect(page).to have_css("table.datatable th.dt-orderable-asc", text: "Identifier")
+      expect(page).to have_content batch.absolute_identifiers.first.full_identifier
+    end
+  end
   it "displays errors if something is wrong" do
     stub_top_container_search(ead_id: "ABID001", repository_id: "4", indicators: 40..41)
     visit "/"

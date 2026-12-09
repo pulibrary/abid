@@ -200,12 +200,9 @@ importers:
       cocoon-js-vanilla:
         specifier: 1.5.1
         version: 1.5.1
-      datatables.net-bs4:
+      datatables.net-bs5:
         specifier: 3.1.6
         version: 3.1.6
-      jquery:
-        specifier: 3.8.0
-        version: 3.8.0
       lux-design-system:
         specifier: 7.17.0
         version: 7.17.0(@popperjs/core@2.11.8)(@types/sortablejs@1.15.9)(vue@3.5.47)
@@ -534,8 +531,8 @@ packages:
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
 
-  datatables.net-bs4@3.1.6:
-    resolution: {integrity: sha512-wyNK4buFkCC/0lvbK3xNXGH5ZQZc8rPf2QWZ3g8fhnZ3TmlZr8zqUTfgydOvRRJLnglNJpSKhBhpsyl2IndUqQ==}
+  datatables.net-bs5@3.1.6:
+    resolution: {integrity: sha512-1ajIPTG2t7SdKh4ggd1hPtfpjubDDor2V2g3tunQ1fN9VYIQV7hyBQcy1p8DOF5JwXUAAe/iiPRBvNMJaNS9uw==}
 
   datatables.net@3.1.6:
     resolution: {integrity: sha512-gHQ2TCiDmN7t5FajFAnCiT8AYxLOtmVaDZELedy79mStrRqxJM7yIU/suknM77b5FeqXrHEYDsitAz8jZGJ1Dw==}
@@ -599,9 +596,6 @@ packages:
   is-glob@4.0.3:
     resolution: {integrity: sha512-xelSayHH36ZgE7ZWhli7pW34hNbNl8Ojv5KVmkJD4hBdD3th8Tfk9vYasLM+mXWOZhFkgZfxhLSnrwRr4elSSg==}
     engines: {node: '>=0.10.0'}
-
-  jquery@3.8.0:
-    resolution: {integrity: sha512-AOYt0viqPysMUTq45O8gF9DuOnBT3Il/8WtM/TT8z/2QeGsZ70ImwSJtNFxznn2R71v8yIgaEunOGo82OY/f0g==}
 
   lightningcss-android-arm64@1.33.0:
     resolution: {integrity: sha512-gEpRTalKdosp4Bb8qWtc2iOgE5SeIHlpS1up9bFq2wAyYhl1UdTObYiHe98zEM9SQvSoqQZ1IQD0JNpg3Ml5pg==}
@@ -1096,7 +1090,7 @@ snapshots:
 
   csstype@3.2.4: {}
 
-  datatables.net-bs4@3.1.6:
+  datatables.net-bs5@3.1.6:
     dependencies:
       datatables.net: 3.1.6
 
@@ -1144,8 +1138,6 @@ snapshots:
     dependencies:
       is-extglob: 2.1.1
     optional: true
-
-  jquery@3.8.0: {}
 
   lightningcss-android-arm64@1.33.0:
     optional: true
