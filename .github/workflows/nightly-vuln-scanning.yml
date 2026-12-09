@@ -20,9 +20,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
       - name: Run Grype vulnerability scanner
-        uses: anchore/scan-action@v7
+        uses: anchore/scan-action@v7.4.3
         id: runscanner
         continue-on-error: true
         with:
@@ -48,7 +48,7 @@ jobs:
         run: echo "${{ steps.scanner.outputs.results }}"
       - name: Create issue
         if: steps.runscanner.outcome != 'success'
-        uses: JasonEtco/create-an-issue@v2
+        uses: JasonEtco/create-an-issue@v2.9.2
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           WORKFLOW_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
@@ -59,7 +59,7 @@ jobs:
       - name: Find existing security issue
         id: issues
         if: steps.runscanner.outcome == 'success'
-        uses: lee-dohm/select-matching-issues@v1
+        uses: lee-dohm/select-matching-issues@v1.2.0
         with:
           query: 'Container Vulnerability Scanner Failed is:open '
           token: ${{ secrets.GITHUB_TOKEN }}
