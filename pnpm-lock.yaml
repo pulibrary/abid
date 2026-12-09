@@ -206,9 +206,6 @@ importers:
       lux-design-system:
         specifier: 7.17.0
         version: 7.17.0(@popperjs/core@2.11.8)(@types/sortablejs@1.15.9)(vue@3.5.47)
-      popper.js:
-        specifier: 1.16.1
-        version: 1.16.1
       postcss:
         specifier: 8.5.34
         version: 8.5.34
@@ -715,10 +712,6 @@ packages:
   picomatch@4.0.7:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
-
-  popper.js@1.16.1:
-    resolution: {integrity: sha512-Wb4p1J4zyFTbM+u6WuO4XstYx4Ky9Cewe4DWrel7B0w6VVICvPwdOpotjzcf6eD8TsckVnIMNONQyPIUFOUbCQ==}
-    deprecated: You can find the new Popper v2 at @popperjs/core, this package is dedicated to the legacy v1
 
   postcss-import@17.0.1:
     resolution: {integrity: sha512-lthLZRa+sMc/xo+lG7TMUvOviwP9ngR0VULnvfXTyOE3JIc0mFrbjcubI6Jx52X+B3IKt9yfp6wwVWE768JezA==}
@@ -1230,8 +1223,6 @@ snapshots:
   picocolors@1.1.1: {}
 
   picomatch@4.0.7: {}
-
-  popper.js@1.16.1: {}
 
   postcss-import@17.0.1(postcss@8.5.34):
     dependencies:
