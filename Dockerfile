@@ -13,8 +13,9 @@ WORKDIR /rails
 RUN gem update --system --no-document && \
     gem install -N bundler
 
-# Install base packages
+# Install base packages and upgrade to get latest security fixes
 RUN apt-get update -qq && \
+    apt-get upgrade -y && \
     apt-get install --no-install-recommends -y curl libjemalloc2 postgresql-client sqlite3 && \
     rm -rf /var/lib/apt/lists /var/cache/apt/archives
 
@@ -74,6 +75,8 @@ RUN bundle exec bootsnap precompile app/ lib/
 # Precompiling assets for production without requiring secret RAILS_MASTER_KEY
 RUN SECRET_KEY_BASE_DUMMY=1 ./bin/rails assets:precompile
 
+# node_modules is only needed by vite to precompile assets
+RUN rm -rf node_modules
 
 # Final stage for app image
 FROM base
