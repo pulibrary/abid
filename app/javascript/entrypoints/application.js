@@ -3,8 +3,8 @@ import Turbolinks from "turbolinks"
 import * as ActiveStorage from "@rails/activestorage"
 import "bootstrap"
 import "@/stylesheets/application.scss"
-import $ from 'jquery';
-import 'datatables.net-bs4';
+import DataTable from 'datatables.net-bs5';
+import "datatables.net-bs5/css/dataTables.bootstrap5.css";
 import {createApp} from "vue";
 import lux from "lux-design-system";
 import "lux-design-system/dist/style.css";
@@ -29,10 +29,12 @@ var loadPage = () => {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  $('.datatable').DataTable({
-    "searching": false,
-    "paging": false,
-    "info": false
+  document.querySelectorAll('table.datatable').forEach((table) => {
+    new DataTable(table, {
+      searching: false,
+      paging: false,
+      info: false
+    })
   })
 })
 document.addEventListener("turbolinks:load", loadPage, { once: false })
