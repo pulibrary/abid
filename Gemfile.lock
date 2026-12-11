@@ -171,7 +171,7 @@ GEM
       logger
     health-monitor-rails (12.9.0)
       railties (>= 6.1)
-    honeybadger (6.10.2)
+    honeybadger (6.10.3)
       logger
       ostruct
     httparty (0.25.1)
@@ -537,7 +537,7 @@ DEPENDENCIES
   ed25519
   factory_bot_rails
   health-monitor-rails (~> 12.9)
-  honeybadger (= 6.10.2)
+  honeybadger (= 6.10.3)
   jbuilder (~> 2.7)
   listen (~> 3.3)
   marc
