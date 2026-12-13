@@ -201,8 +201,8 @@ importers:
         specifier: 1.5.1
         version: 1.5.1
       datatables.net-bs5:
-        specifier: 3.1.6
-        version: 3.1.6
+        specifier: 3.1.7
+        version: 3.1.7
       lux-design-system:
         specifier: 7.17.1
         version: 7.17.1(@popperjs/core@2.11.8)(@types/sortablejs@1.15.9)(vue@3.5.47)
@@ -520,11 +520,11 @@ packages:
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
 
-  datatables.net-bs5@3.1.6:
-    resolution: {integrity: sha512-1ajIPTG2t7SdKh4ggd1hPtfpjubDDor2V2g3tunQ1fN9VYIQV7hyBQcy1p8DOF5JwXUAAe/iiPRBvNMJaNS9uw==}
+  datatables.net-bs5@3.1.7:
+    resolution: {integrity: sha512-erOZIgrKTYPiln7IWxIvU9YNOoXPe/X+v2T4hA488NHyqi++PW1O6vVej7pJ/C/yUb5yGqrSBtuCMuOayJ6z1g==}
 
-  datatables.net@3.1.6:
-    resolution: {integrity: sha512-gHQ2TCiDmN7t5FajFAnCiT8AYxLOtmVaDZELedy79mStrRqxJM7yIU/suknM77b5FeqXrHEYDsitAz8jZGJ1Dw==}
+  datatables.net@3.1.7:
+    resolution: {integrity: sha512-skyZ6PA2mODj2TQSJvIf1ctZTRc0kXBzxwoi8UuZ5U8AziZOUhi4Zpczn1YqU8Fiw6pb5EFlqJBUe5IHXtVRpA==}
 
   date-fns-tz@2.0.1:
     resolution: {integrity: sha512-fJCG3Pwx8HUoLhkepdsP7Z5RsucUi+ZBOxyM5d0ZZ6c4SdYustq0VMmOu6Wf7bli+yS/Jwp91TOCqn9jMcVrUA==}
@@ -1050,11 +1050,11 @@ snapshots:
 
   csstype@3.2.4: {}
 
-  datatables.net-bs5@3.1.6:
+  datatables.net-bs5@3.1.7:
     dependencies:
-      datatables.net: 3.1.6
+      datatables.net: 3.1.7
 
-  datatables.net@3.1.6: {}
+  datatables.net@3.1.7: {}
 
   date-fns-tz@2.0.1(date-fns@2.30.0):
     dependencies:
