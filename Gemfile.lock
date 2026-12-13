@@ -237,7 +237,7 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    net-ssh (8.2.0)
+    net-ssh (8.3.0)
       logger
       openssl (>= 3.2.0)
     nio4r (2.7.5)
@@ -287,10 +287,10 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0-aarch64-linux-gnu)
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
+    prism (2.2.0-aarch64-linux-gnu)
+    prism (2.2.0-arm64-darwin)
+    prism (2.2.0-x86_64-darwin)
+    prism (2.2.0-x86_64-linux-gnu)
     pry (0.16.1)
       coderay (~> 1.1)
       method_source (~> 1.0)
@@ -301,12 +301,12 @@ GEM
     pry-rails (0.3.11)
       pry (>= 0.13.0)
     public_suffix (7.1.0)
-    puma (8.1.4)
+    puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
-    rack-mini-profiler (5.0.0)
-      rack (>= 1.2.0)
+    rack-mini-profiler (5.0.1)
+      rack (>= 2.1.0)
     rack-oauth2 (2.3.0)
       activesupport
       attr_required
@@ -544,7 +544,7 @@ DEPENDENCIES
   net-imap
   net-pop
   net-smtp
-  net-ssh (= 8.2.0)
+  net-ssh (= 8.3.0)
   omniauth-rails_csrf_protection
   omniauth_openid_connect
   pg
