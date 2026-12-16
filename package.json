@@ -7,9 +7,9 @@
     "@rails/ujs": "7.1.2",
     "bootstrap": "5.3.9",
     "cocoon-js-vanilla": "1.5.1",
-    "datatables.net-bs5": "3.1.7",
+    "datatables.net-bs5": "3.1.8",
     "lux-design-system": "7.17.1",
-    "postcss": "8.5.34",
+    "postcss": "8.5.35",
     "postcss-import": "17.0.1",
     "sass": "1.109.0",
     "turbolinks": "5.2.0",
@@ -22,7 +22,7 @@
     "vite": "8.4.2",
     "vite-plugin-ruby": "5.2.6"
   },
-  "packageManager": "pnpm@12.28.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "build": "vite build --outDir public"
   }
