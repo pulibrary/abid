@@ -13,12 +13,12 @@
     "postcss-import": "17.0.1",
     "sass": "1.109.0",
     "turbolinks": "5.2.0",
-    "vue": "3.5.47",
+    "vue": "3.5.48",
     "vue-turbolinks": "2.2.2"
   },
   "version": "0.1.0",
   "devDependencies": {
-    "@vitejs/plugin-vue": "6.1.1",
+    "@vitejs/plugin-vue": "6.1.2",
     "vite": "8.4.4",
     "vite-plugin-ruby": "5.2.6"
   },
