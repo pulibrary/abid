@@ -55,6 +55,13 @@
         "node-version"
       ],
       "minimumReleaseAge": "4 hours"
+    },
+    {
+      "description": "Bootstrap 5 is incompatible with Sass 2 (https://github.com/twbs/bootstrap/issues/43729)",
+      "matchPackageNames": [
+        "sass"
+      ],
+      "allowedVersions": "<2"
     }
   ],
   "customManagers": [
