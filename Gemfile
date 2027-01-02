@@ -8,7 +8,7 @@ gem "archivesspace-client", "0.7.0"
 gem "base64", "0.3.0" # To make the application bundle correctly
 gem "bootsnap", ">= 1.4.4", require: false
 gem "cocoon"
-gem "csv", "~> 3.3.2"
+gem "csv", "~> 3.4.0"
 gem "devise"
 gem "health-monitor-rails", "~> 12.9"
 gem "honeybadger", "6.10.3"
@@ -17,7 +17,7 @@ gem "marc"
 gem "net-imap", require: false
 gem "net-pop", require: false
 gem "net-smtp", require: false
-gem "net-ssh", "8.3.0"
+gem "net-ssh", "8.3.1"
 gem "omniauth_openid_connect"
 gem "omniauth-rails_csrf_protection"
 gem "pg"
